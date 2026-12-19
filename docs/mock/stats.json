@@ -1,0 +1,34 @@
+{
+  "total_reports": 48,
+  "by_type": {
+    "found": 24,
+    "lost": 24
+  },
+  "by_status": {
+    "open": 28,
+    "matched": 12,
+    "resolved": 8
+  },
+  "by_category": {
+    "Books": 8,
+    "Electronics": 12,
+    "Other": 8,
+    "Stationery": 4,
+    "Accessories": 8,
+    "Clothing": 4,
+    "ID/Documents": 4
+  },
+  "by_location": {
+    "东区食堂": 8,
+    "第一教学楼": 8,
+    "图书馆": 14,
+    "学生中心": 6,
+    "实验楼": 6,
+    "体育馆": 6
+  },
+  "claims_by_status": {
+    "approved": 4,
+    "pending": 6,
+    "rejected": 2
+  }
+}

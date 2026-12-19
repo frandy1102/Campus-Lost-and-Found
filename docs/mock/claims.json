@@ -1,0 +1,107 @@
+{
+  "total": 12,
+  "items": [
+    {
+      "claim_id": "DEMO-C12",
+      "item_id": "DEMO-I034",
+      "status": "pending",
+      "created_at": "2026-11-18T05:00:00+00:00",
+      "item_name": "棕色运动外套",
+      "claimant_name": "赵小雨"
+    },
+    {
+      "claim_id": "DEMO-C11",
+      "item_id": "DEMO-I030",
+      "status": "approved",
+      "created_at": "2026-11-16T05:00:00+00:00",
+      "reviewed_at": "2026-11-16T07:00:00+00:00",
+      "item_name": "深蓝色校园卡",
+      "claimant_name": "林晓文"
+    },
+    {
+      "claim_id": "DEMO-C10",
+      "item_id": "DEMO-I022",
+      "status": "pending",
+      "created_at": "2026-11-12T05:00:00+00:00",
+      "item_name": "银色移动硬盘",
+      "claimant_name": "何青"
+    },
+    {
+      "claim_id": "DEMO-C09",
+      "item_id": "DEMO-I020",
+      "status": "pending",
+      "created_at": "2026-11-11T05:00:00+00:00",
+      "item_name": "白色保温杯",
+      "claimant_name": "吴桐"
+    },
+    {
+      "claim_id": "DEMO-C08",
+      "item_id": "DEMO-I018",
+      "status": "approved",
+      "created_at": "2026-11-10T05:00:00+00:00",
+      "reviewed_at": "2026-11-10T07:00:00+00:00",
+      "item_name": "蓝色笔袋",
+      "claimant_name": "刘晓明"
+    },
+    {
+      "claim_id": "DEMO-C07",
+      "item_id": "DEMO-I016",
+      "status": "rejected",
+      "created_at": "2026-11-09T05:00:00+00:00",
+      "reviewed_at": "2026-11-09T07:00:00+00:00",
+      "item_name": "银色钥匙串",
+      "claimant_name": "周远"
+    },
+    {
+      "claim_id": "DEMO-C06",
+      "item_id": "DEMO-I014",
+      "status": "pending",
+      "created_at": "2026-11-08T05:00:00+00:00",
+      "item_name": "黑色科学计算器",
+      "claimant_name": "李星禾"
+    },
+    {
+      "claim_id": "DEMO-C05",
+      "item_id": "DEMO-I012",
+      "status": "approved",
+      "created_at": "2026-11-07T05:00:00+00:00",
+      "reviewed_at": "2026-11-07T07:00:00+00:00",
+      "item_name": "米色帆布袋",
+      "claimant_name": "王晨"
+    },
+    {
+      "claim_id": "DEMO-C04",
+      "item_id": "DEMO-I010",
+      "status": "rejected",
+      "created_at": "2026-11-06T05:00:00+00:00",
+      "reviewed_at": "2026-11-06T07:00:00+00:00",
+      "item_name": "灰色运动外套",
+      "claimant_name": "许晴川"
+    },
+    {
+      "claim_id": "DEMO-C03",
+      "item_id": "DEMO-I008",
+      "status": "pending",
+      "created_at": "2026-11-05T05:00:00+00:00",
+      "item_name": "绿色数据库原理教材",
+      "claimant_name": "周远"
+    },
+    {
+      "claim_id": "DEMO-C02",
+      "item_id": "DEMO-I006",
+      "status": "pending",
+      "created_at": "2026-11-04T05:00:00+00:00",
+      "item_name": "蓝色校园卡",
+      "claimant_name": "林晓文"
+    },
+    {
+      "claim_id": "DEMO-C01",
+      "item_id": "DEMO-I004",
+      "status": "approved",
+      "created_at": "2026-11-03T05:00:00+00:00",
+      "reviewed_at": "2026-11-03T07:00:00+00:00",
+      "item_name": "白色蓝牙耳机",
+      "claimant_name": "陈予宁"
+    }
+  ]
+}

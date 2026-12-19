@@ -1,0 +1,16 @@
+{
+  "item_id": "DEMO-I001",
+  "candidates": [
+    {
+      "item_id": "DEMO-I002",
+      "item_name": "黑色折叠伞",
+      "score": 100,
+      "reasons": [
+        "类别相同",
+        "颜色相同",
+        "地点相同",
+        "拾取时间在丢失后 2 小时内"
+      ]
+    }
+  ]
+}

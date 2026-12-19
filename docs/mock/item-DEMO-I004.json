@@ -1,0 +1,19 @@
+{
+  "item_id": "DEMO-I004",
+  "item_name": "白色蓝牙耳机",
+  "category": "Electronics",
+  "type": "found",
+  "description": "充电盒贴有星星图案，暂存于值班室。",
+  "location": "第一教学楼",
+  "date_reported": "2026-11-03T03:20:00+00:00",
+  "incident_date": "2026-11-03T03:00:00+00:00",
+  "status": "resolved",
+  "reward": 0,
+  "tags": [
+    "蓝牙耳机",
+    "白色"
+  ],
+  "color": "白色",
+  "brand": "星声",
+  "matched_item_id": "DEMO-I003"
+}
