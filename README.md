@@ -97,3 +97,5 @@ DATABASE_NAME=campus_findback
 本项目用于本地课程演示，使用模拟用户和样例数据。演示身份切换不提供正式登录认证。请勿填写真实隐私信息或将调试服务直接暴露到公网。
 
 项目基于 [ROHIT7773TRX/FindBack](https://github.com/ROHIT7773TRX/FindBack) 改编，保留上游 [MIT 许可及版权声明](LICENSE)。小组使用 AI 工具辅助开发，在原有数据模型与数据库连接基础上，扩展了认领记录、物品匹配字段、索引和验收流程，并开发了 Flask 接口和中文前端。
+
+出现任何问题请借用AI工具进行处理与学习
